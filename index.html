@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shodiyor Rizayev | Mobilograf & Videomaker</title>
+    <meta name="description" content="Shodiyor Rizayev - professional mobilograf va videomaker.">
+    
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cinematic Preloader -->
+    <div id="preloader">
+        <div class="loader-content" style="text-align: center;">
+            <div class="logo font-outfit" style="font-size: 2rem;">SHODIYOR <span class="gradient-text">RIZAYEV</span></div>
+            <div class="loader-bar-container" style="margin: 2rem auto 0;"><div class="loader-bar"></div></div>
+        </div>
+    </div>
+
+    <div id="cursor"></div>
+    <div id="cursor-blur"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-container">
+            <a href="#home" class="logo font-outfit">SHODIYOR <span class="gradient-text">RIZAYEV</span></a>
+            <div class="nav-links">
+                <a href="#home" data-i18n="nav_home">Bosh sahifa</a>
+                <a href="#services" data-i18n="nav_services">Xizmatlar</a>
+                <a href="#portfolio" data-i18n="nav_portfolio">Portfolio</a>
+                <a href="#skills" data-i18n="nav_skills">Xususiyatlar</a>
+                <a href="#contact" data-i18n="nav_contact">Bog'lanish</a>
+            </div>
+            <div style="display: flex; gap: 10px; align-items: center;">
+                <div class="lang-switch">
+                    <button onclick="setLang('uz')" id="btn-uz" class="active">UZ</button>
+                    <button onclick="setLang('ru')" id="btn-ru">RU</button>
+                </div>
+                <a href="https://t.me/kyrflow" class="btn btn-secondary" style="padding: 0.5rem 1.5rem; font-size: 0.8rem;">TELEGRAM</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-content">
+            <span class="hero-tag reveal" data-i18n="hero_tag">Cinematic Videography</span>
+            <h1 class="reveal"><span data-i18n="hero_title_1">Salom, men</span><br><span class="gradient-text">Shodiyor Rizayev</span></h1>
+            <p class="reveal" id="typing-text" style="font-weight: 600;"></p>
+            <div class="reveal" style="display: flex; gap: 1rem; justify-content: center;">
+                <a href="#portfolio" class="btn btn-primary" data-i18n="btn_portfolio">Portfolio</a>
+                <a href="#contact" class="btn btn-secondary" data-i18n="btn_contact">Bog'lanish</a>
+            </div>
+
+            <!-- Hero Stats -->
+            <div class="stats-grid reveal">
+                <div class="stat-card glass">
+                    <div class="stat-number">15</div>
+                    <div class="stat-label" data-i18n="stat_age">Yosh</div>
+                </div>
+                <div class="stat-card glass">
+                    <div class="stat-number">5+</div>
+                    <div class="stat-label" data-i18n="stat_exp">Tajriba (oy)</div>
+                </div>
+                <div class="stat-card glass">
+                    <div class="stat-number">4K</div>
+                    <div class="stat-label" data-i18n="stat_cine">Sifat</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="hero-tag" data-i18n="ser_tag">Nimalar qila olaman?</span>
+                <h2 data-i18n="ser_title">Professional Xizmatlar</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card glass reveal">
+                    <i class="bi bi-camera-reels service-icon"></i>
+                    <h3 data-i18n="ser_1_t">Reels tayyorlash</h3>
+                    <p data-i18n="ser_1_d">Instagram va TikTok uchun trend darajasidagi, yuqori sifatli reels videolar.</p>
+                </div>
+                <div class="service-card glass reveal">
+                    <i class="bi bi-film service-icon"></i>
+                    <h3 data-i18n="ser_2_t">Video montaj</h3>
+                    <p data-i18n="ser_2_d">Kreativ o'tishlar, silliq montaj va dinamik sound design.</p>
+                </div>
+                <div class="service-card glass reveal">
+                    <i class="bi bi-phone service-icon"></i>
+                    <h3 data-i18n="ser_3_t">Cinematic video</h3>
+                    <p data-i18n="ser_3_d">Sizning mahsulotingiz yoki xizmatingiz uchun professional qisqa metrajli videolar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" style="background: rgba(255,255,255,0.02);">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="hero-tag" data-i18n="port_tag">Mening ishlarim</span>
+                <h2 data-i18n="port_title">Cinematic Gallereya</h2>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item reveal">
+                    <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=800" alt="Work 1">
+                    <div class="portfolio-overlay">
+                        <h4 class="font-outfit" data-i18n="port_1_t">Urban Story</h4>
+                        <p style="color: var(--text-muted); font-size: 0.8rem;">REELS / CINEMATIC</p>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal">
+                    <img src="https://images.unsplash.com/photo-1533107862482-0e6974b06ec4?auto=format&fit=crop&w=800" alt="Work 2">
+                    <div class="portfolio-overlay">
+                        <h4 class="font-outfit" data-i18n="port_2_t">Travel Vibe</h4>
+                        <p style="color: var(--text-muted); font-size: 0.8rem;">MONTAGE / COLOR</p>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal glass flex-center" style="border: 2px dashed var(--glass-border); aspect-ratio: 16/9;">
+                    <div style="text-align: center; padding: 2rem;">
+                        <i class="bi bi-plus-circle" style="font-size: 3rem; color: var(--primary); opacity: 0.5; margin-bottom: 1rem; display: block;"></i>
+                        <h4 class="font-outfit" data-i18n="port_next_t">Sizning loyihangiz</h4>
+                        <p style="color: var(--text-muted); font-size: 0.8rem;" data-i18n="port_next_d">BIZ BIRGALIKDA YARATAMIZ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <div class="skills-container">
+                <div class="reveal">
+                    <span class="hero-tag" data-i18n="skill_tag">Texnologiyalar</span>
+                    <h2 data-i18n="skill_title">Nega men bilan ishlash kerak?</h2>
+                    <p style="color: var(--text-dim); margin-top: 1.5rem;" data-i18n="skill_desc">
+                        Professional mobilografiya yo'nalishi bitiruvchisiman. Faqat telefon orqali yuqori darajadagi natijaga erishamiz.
+                    </p>
+                </div>
+                <div class="glass" style="padding: 3rem;">
+                    <div class="skill-bar-container reveal">
+                        <div class="skill-info"><span>CapCut Precision</span><span>95%</span></div>
+                        <div class="skill-track"><div class="skill-fill" data-width="95"></div></div>
+                    </div>
+                    <div class="skill-bar-container reveal">
+                        <div class="skill-info"><span>Color Grading</span><span>85%</span></div>
+                        <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
+                    </div>
+                    <div class="skill-bar-container reveal">
+                        <div class="skill-info"><span>Creative Vision</span><span>98%</span></div>
+                        <div class="skill-track"><div class="skill-fill" data-width="98"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="contact-card glass reveal">
+                <div class="contact-info">
+                    <span class="hero-tag" data-i18n="cont_tag">Hamkorlik</span>
+                    <h2 data-i18n="cont_title">Bog'lanish uchun</h2>
+                    <p style="color: var(--primary); font-weight: 600;" data-i18n="cont_first">Siz mening birinchi mijozim bo'lishingiz mumkin!</p>
+                    <div class="contact-methods" style="margin-top: 2rem;">
+                        <a href="tel:+998200126436" class="contact-method">
+                            <div class="contact-icon"><i class="bi bi-telephone"></i></div>
+                            <div>
+                                <div style="font-size: 0.7rem; color: var(--text-muted);" data-i18n="cont_phone">TELEFON</div>
+                                <div style="font-weight: 600;">+998 20 012 64 36</div>
+                            </div>
+                        </a>
+                        <a href="https://t.me/kyrflow" target="_blank" class="contact-method">
+                            <div class="contact-icon"><i class="bi bi-telegram"></i></div>
+                            <div>
+                                <div style="font-size: 0.7rem; color: var(--text-muted);">TELEGRAM</div>
+                                <div style="font-weight: 600;">@kyrflow</div>
+                            </div>
+                        </a>
+                        <a href="https://www.instagram.com/srball_10/" target="_blank" class="contact-method">
+                            <div class="contact-icon"><i class="bi bi-instagram"></i></div>
+                            <div>
+                                <div style="font-size: 0.7rem; color: var(--text-muted);">INSTAGRAM</div>
+                                <div style="font-weight: 600;">@srball_10</div>
+                            </div>
+                        </a>
+                        <a href="https://www.instagram.com/urix_studio/" target="_blank" class="contact-method">
+                            <div class="contact-icon"><i class="bi bi-camera-video"></i></div>
+                            <div>
+                                <div style="font-size: 0.7rem; color: var(--text-muted);">URIX STUDIO</div>
+                                <div style="font-weight: 600;">@urix_studio</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div style="background: rgba(255,255,255,0.02); padding: 3rem; border-radius: 20px;">
+                    <h4 class="font-outfit" style="margin-bottom: 1.5rem; font-size: 1.5rem;" data-i18n="cont_sub">G'oya bormi?</h4>
+                    <p style="color: var(--text-dim); margin-bottom: 2rem;" data-i18n="cont_desc">
+                        Keling, birgalikda yangi tarix yaratamiz. Tezroq bog'laning!
+                    </p>
+                    <a href="https://t.me/kyrflow" class="btn btn-primary" style="width: 100%; justify-content: center;" data-i18n="cont_btn">HAMKORLIKNI BOSHLASH</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="padding: 4rem 0; text-align: center; border-top: 1px solid var(--glass-border);">
+        <div class="container">
+            <div class="logo font-outfit" style="margin-bottom: 1rem;">SHODIYOR <span class="gradient-text">RIZAYEV</span></div>
+            <p style="color: var(--text-muted); font-size: 0.8rem;" id="footer-copy"></p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
